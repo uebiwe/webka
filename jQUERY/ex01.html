@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>jquery</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial; }
+        h4 { margin: 10px; padding:6px; background: #eee; text-align:center; }
+        .bar { position:relative; display:block; cursor:pointer; margin:6px; padding:6px; background:#def; text-align:center; }
+        h4:hover {
+            color: green;
+        }
+        #cln button {
+            padding: 5px 10px;
+            margin: 5px;
+        }
+        #cln button:active {
+            background-color: red;
+            color: white;
+        }
+        #cln button:not(:active) {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<h4>Скрытие и масштабирование изображения</h4>
+<div class="bar" onmousedown="$('#ris').fadeOut(2000);" onmouseup="$('#ris').fadeIn(2000);">fadeOut/In</div>
+<div class="bar" onmousedown="$('#ris').fadeToggle(2000);" onmouseup="">fadeToggle</div>
+<div class="bar" onmousedown="$('#ris').slideDown(2000);" onmouseup="$('#ris').slideUp(2000);">slideUp/Down</div>
+<div class="bar" onmousedown="$('#ris').slideToggle(2000);" onmouseup="">slideToggle</div>
+<div class="bar" onmousedown="$('#ris').hide(2000);" onmouseup="$('#ris').show(2000);">hide / show</div>
+<div class="bar" onmousedown="$('#ris').toggle(2000);" onmouseup="">toggle</div>
+
+<img id="ris" src="pic/hacker.jpg" style="display:none;" />
+
+<h4>Вставка и удаление изображений</h4>
+<div class="bar" onclick="$('#nw').prepend('<img src=pic/zaj.gif>');">перед</div>
+<div class="bar" onclick="$('#nw').append('<img src=pic/vlk.gif>');">после</div>
+<div class="bar" onclick="$('#nw').before('допуск_к_зачету');">текст</div>
+<div class="bar" onclick="$('#nw img').replaceWith('<img src=pic/bura.gif>');">заменить</div>
+<div class="bar" onclick="$('#nw').empty();">удалить</div>
+
+<div id="nw"></div>
+
+<h4>Клонирование изображений. Использование анонимных функций</h4>
+<div id="cln"><img src="pic/pop.gif" /><button>клонировать попугая</button></div>
+
+<script>
+$(document).ready(function() {
+    $('h4').hover(
+        function() {
+            $(this).css('color', 'green');
+        },
+        function() {
+            $(this).css('color', 'black');
+        }
+    );
+
+    var imageInserted = false;
+    $('.bar:contains("Вставка и удаление изображений")').nextAll('.bar').first().click(function() {
+        if (!imageInserted) {
+            $('#nw').append('<img src="pic/vlk.gif" style="position:absolute; left:500px;">');
+            imageInserted = true;
+        } else {
+            $('#nw img:last').hide();
+            imageInserted = false;
+        }
+    });
+
+    $('#cln button').click(function() {
+        $('#cln').append($('#cln img').clone());
+    });
+
+    $('#ris').dblclick(function() {
+        $(this).css({ 'border': '3px solid #0be' });
+    });
+
+    $('#cln button').mousedown(function() {
+        $(this).css({
+            'background-color': 'red',
+            'color': 'white'
+        });
+    }).mouseup(function() {
+        $(this).css({
+            'background-color': 'black',
+            'color': 'white'
+        });
+    });
+});
+</script>
+
+</body>
+</html>

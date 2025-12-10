@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body class="p-4">
+
+  <h2>1. Цветной текст</h2>
+  <p class="text-primary">Текст синего цвета (primary)</p>
+  <p class="text-secondary">Текст серого цвета (secondary)</p>
+  <p class="text-success">Текст зелёного цвета (success)</p>
+  <p class="text-danger">Текст красного цвета (danger)</p>
+  <p class="text-warning">Текст жёлтого цвета (warning)</p>
+  <p class="text-info">Текст голубого цвета (info)</p>
+  <p class="text-dark">Темно-серый текст (dark)</p>
+
+  <hr />
+
+
+  <h2>2. Кнопки и группировка</h2>
+  <div class="mb-3">
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-secondary">Secondary</button>
+    <button class="btn btn-success">Success</button>
+    <button class="btn btn-danger">Danger</button>
+    <button class="btn btn-warning text-dark">Warning</button>
+    <button class="btn btn-info text-dark">Info</button>
+    <button class="btn btn-light text-dark">Light</button>
+  </div>
+
+  <h3>Группа кнопок</h3>
+  <div class="btn-group" role="group">
+    <button class="btn btn-outline-primary">1</button>
+    <button class="btn btn-outline-secondary">2</button>
+    <button class="btn btn-outline-success">3</button>
+  </div>
+
+  <hr />
+
+  <h2>3. Фоны с цветами</h2>
+  <div class="p-2 bg-primary text-white mb-1">Фон: primary</div>
+  <div class="p-2 bg-secondary text-white mb-1">Фон: secondary</div>
+  <div class="p-2 bg-success text-white mb-1">Фон: success</div>
+  <div class="p-2 bg-danger text-white mb-1">Фон: danger</div>
+  <div class="p-2 bg-warning text-dark mb-1">Фон: warning</div>
+  <div class="p-2 bg-info text-dark mb-1">Фон: info</div>
+  <div class="p-2 bg-dark text-white mb-1">Фон: dark</div>
+
+  <hr />
+
+  <h2>4. Альтернирующая таблица</h2>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>имя</th>
+        <th>роль</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Анна</td>
+        <td>Разработчик</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Борис</td>
+        <td>Дизайнер</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Виктория</td>
+        <td>Менеджер</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Глеб</td>
+        <td>Тестировщик</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Дарья</td>
+        <td>Аналитик</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr />
+
+  <h2>5. Форма на Bootstrap</h2>
+  <form>
+    <div class="mb-3">
+      <label for="name" class="form-label">Имя</label>
+      <input type="text" class="form-control" id="name" placeholder="Введите имя" />
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" class="form-control" id="email" placeholder="example@email.com" />
+    </div>
+    <div class="mb-3">
+      <label for="phone" class="form-label">Телефон</label>
+      <input type="tel" class="form-control" id="phone" placeholder="+7 (999) 123-45-67" />
+    </div>
+    <div class="mb-3">
+      <label for="department" class="form-label">Отдел</label>
+      <select class="form-select" id="department">
+        <option selected>Выберите отдел</option>
+        <option>IT</option>
+        <option>Финансы</option>
+        <option>Маркетинг</option>
+      </select>
+    </div>
+    <div class="mb-3 form-check">
+      <input class="form-check-input" type="checkbox" id="newsletter" />
+      <label class="form-check-label" for="newsletter">Получать рассылку</label>
+    </div>
+    <button type="submit" class="btn btn-primary">Отправить</button>
+  </form>
+
+  <h2>6. Адаптивный макет (3 + 4 колонки)</h2>
+  <div class="row mb-4">
+    <div class="col-md-4 col-sm-6 col-12">
+      <div class="border p-3 text-center">Колонка 1 из 3</div>
+    </div>
+    <div class="col-md-4 col-sm-6 col-12">
+      <div class="border p-3 text-center">Колонка 2 из 3</div>
+    </div>
+    <div class="col-md-4 col-sm-6 col-12">
+      <div class="border p-3 text-center">Колонка 3 из 3</div>
+    </div>
+  </div>
+
+  <div class="row mb-4">
+    <div class="col-md-3 col-sm-6 col-12">
+      <div class="border p-3 text-center">Колонка 1 из 4</div>
+    </div>
+    <div class="col-md-3 col-sm-6 col-12">
+      <div class="border p-3 text-center">Колонка 2 из 4</div>
+    </div>
+    <div class="col-md-3 col-sm-6 col-12">
+      <div class="border p-3 text-center">Колонка 3 из 4</div>
+    </div>
+    <div class="col-md-3 col-sm-6 col-12">
+      <div class="border p-3 text-center">Колонка 4 из 4</div>
+    </div>
+  </div>
+
+
+  <h2>7. Карточки в макете</h2>
+  <div class="row mb-4">
+    <div class="col-md-4 col-sm-6 col-12">
+      <div class="card">
+        <img src="#" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Карточка 1</h5>
+          <p class="card-text">описание первой карточки.</p>
+          <a href="#" class="btn btn-primary">Подробнее</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6 col-12">
+      <div class="card">
+        <img src="#" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Карточка 2</h5>
+          <p class="card-text">описание второй карточки.</p>
+          <a href="#" class="btn btn-success">Перейти</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6 col-12">
+      <div class="card">
+        <img src="#" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Карточка 3</h5>
+          <p class="card-text">описание третьей карточки.</p>
+          <a href="#" class="btn btn-info text-dark">Узнать</a>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="col-md-4 col-sm-6 col-12 d-none d-md-block">
+      <div class="card">
+        <img src="#" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Карточка 4</h5>
+          <p class="card-text">доп карточка на больших экранах.</p>
+          <a href="#" class="btn btn-warning text-dark">нажми</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <h2>8. Аккордеон</h2>
+  <div class="accordion mb-4" id="myAccordion">
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingOne">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+          Раздел 1: О проекте
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#myAccordion">
+        <div class="accordion-body">
+          цели+задачи
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+          раздел 2: команда
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#myAccordion">
+        <div class="accordion-body">
+          отряд самоубийц
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+          раздел 3: контакты
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#myAccordion">
+        <div class="accordion-body">
+          связаться с нами можно по email: team@example.com
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <h2>9. Уведомления</h2>
+  <div class="alert alert-success mb-2" role="alert">
+    ✅ успех
+  </div>
+  <div class="alert alert-danger mb-4" role="alert">
+    ❌ ошибка
+  </div>
+
+
+  <h2>10. Подсказки (наведите курсор)</h2>
+  <p>
+    Наведите на кнопки, чтобы увидеть подсказки:
+  </p>
+  <button type="button" class="btn btn-secondary" 
+          data-bs-toggle="tooltip" 
+          data-bs-placement="top" 
+          title="Это подсказка сверху">
+    подсказка сверху
+  </button>
+  <button type="button" class="btn btn-info text-dark"
+          data-bs-toggle="tooltip" 
+          data-bs-placement="right" 
+          title="Информация: кликните для деталей">
+    подсказка справа
+  </button>
+
+
+  <script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+      return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
